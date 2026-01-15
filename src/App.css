@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #0b0b0b;
+  color: #f5f1eb;
+}
+
+section {
+  min-height: 100vh;
+  padding: 120px 80px;
+}
+
+h1, h2 {
+  font-family: "Playfair Display", serif;
+  letter-spacing: 0.04em;
+}
+
+@keyframes floatGlow {
+  from { transform: translateY(-10%); }
+  to { transform: translateY(10%); }
+}
